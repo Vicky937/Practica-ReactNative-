@@ -1,0 +1,119 @@
+{
+  "users": [
+        { 
+            "id": 1, 
+            "username": "admin", 
+            "password": "admin" 
+        },
+        {
+            "id": 2,
+            "username": "user",
+            "password": "user" 
+        }
+    ],
+  "cursos": [
+    { 
+        "id": 1, 
+        "nombre": "React Native", 
+        "descripcion": "Curso de React Native", 
+        "hora": "9:00 - 10:00" 
+    },
+    { 
+        "id": 2, 
+        "nombre": "Inglés", 
+        "descripcion": "Curso de Inglés", 
+        "hora": "10:00 - 11:00" 
+    },
+    { 
+        "id": 3, 
+        "nombre": "Android", 
+        "descripcion": "Curso de Android", 
+        "hora": "8:00 - 9:00" }
+  ],
+  "students": [
+    { 
+        "id": 1, 
+        "nombre": "Juan Carlos", 
+        "edad": "22" 
+    },
+    { 
+        "id": 2, 
+        "nombre": "María López", 
+        "edad": "21" 
+    },
+    { 
+        "id": 3, 
+        "nombre": "Carlos Pérez", 
+        "edad": "23" 
+    },
+    {
+        "id":4,
+        "nombre": "Juan Soto",
+        "edad": "24"
+    }
+  ],
+  "matriculas": [
+    { 
+        "id": 1, 
+        "studentId": 1, 
+        "courseId": 1 
+    },
+    { 
+        "id": 2, 
+        "studentId": 2, 
+        "courseId": 2 
+    },
+    { 
+        "id": 3, 
+        "studentId": 3, 
+        "courseId": 1 
+    },
+    {
+        "id": 4,
+        "studentId": 4,
+        "courseId":2
+    },
+    {
+        "id": 4,
+        "studentId": 1,
+        "courseId":2
+    },
+    {
+        "id": 4,
+        "studentId": 1,
+        "courseId": 3
+    }
+  ],
+  "tareas":[
+    {
+        "id":1,
+        "titulo":"Tarea 1",
+        "descripcion":"Descripcion de la tarea 1",
+        "fechaEntrega":"2023-10-03"
+    },
+    {
+        "id":2,
+        "titulo":"Tarea 2",
+        "descripcion":"Descripcion de la tarea 2",
+        "fechaEntrega":"2023-10-04"
+    },
+    {
+        "id":3,
+        "titulo":"Tarea 3",
+        "descripcion":"Descripcion de la tarea 3",
+        "fechaEntrega":"2023-10-03"
+    },
+    {
+        "id":4,
+        "titulo":"Tarea 4",
+        "descripcion":"Descripcion de la tarea 4",
+        "fechaEntrega":"2023-10-05"
+    },
+    {
+        "id":5,
+        "titulo":"Tarea 5",
+        "descripcion":"Descripcion de la tarea 5",
+        "fechaEntrega":"2023-10-04"
+    }
+  ]
+}
